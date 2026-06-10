@@ -1,0 +1,356 @@
+{
+  "employees": [
+    {
+      "id": "ADMIN01",
+      "name": "sarah",
+      "email": "sarah.hr@company.com",
+      "password": "password123",
+      "role": "admin",
+      "designation": "HR Director",
+      "department": "Human Resources",
+      "phone": "+1 (555) 019-2834",
+      "leaveBalance": {
+        "annual": 12,
+        "sick": 7,
+        "casual": 5
+      },
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "status": "Active"
+    },
+    {
+      "id": "EMP001",
+      "name": "Girivasan",
+      "email": "john.doe@company.com",
+      "password": "Girivasan@123",
+      "role": "employee",
+      "designation": "Senior Frontend Engineer",
+      "department": "Engineering",
+      "phone": "+1 (555) 019-3847",
+      "leaveBalance": {
+        "annual": 15,
+        "sick": 6,
+        "casual": 4
+      },
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150",
+      "status": "Active"
+    },
+    {
+      "id": "EMP002",
+      "name": "Jane Smith",
+      "email": "jane.smith@company.com",
+      "password": "password123",
+      "role": "employee",
+      "designation": "Product Manager",
+      "department": "Product Management",
+      "phone": "+1 (555) 019-4756",
+      "leaveBalance": {
+        "annual": 18,
+        "sick": 8,
+        "casual": 6
+      },
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "status": "On Break"
+    },
+    {
+      "id": "EMP003",
+      "name": "Bob Johnson",
+      "email": "bob.johnson@company.com",
+      "password": "password123",
+      "role": "employee",
+      "designation": "Backend Tech Lead",
+      "department": "Engineering",
+      "phone": "+1 (555) 019-5678",
+      "leaveBalance": {
+        "annual": 10,
+        "sick": 4,
+        "casual": 3
+      },
+      "avatar": "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150",
+      "status": "Active"
+    },
+    {
+      "id": "EMP004",
+      "name": "Alice Williams",
+      "email": "alice.williams@company.com",
+      "password": "password123",
+      "role": "employee",
+      "designation": "UI/UX Designer",
+      "department": "Design",
+      "phone": "+1 (555) 019-6789",
+      "leaveBalance": {
+        "annual": 14,
+        "sick": 5,
+        "casual": 5
+      },
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150",
+      "status": "Active"
+    },
+    {
+      "id": "EMP006",
+      "leaveBalance": {
+        "annual": 15,
+        "sick": 7,
+        "casual": 5
+      },
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "status": "Active",
+      "name": "dhayanidhi",
+      "email": "dhayaravi@gmail.com",
+      "password": "password123",
+      "designation": "Frontend Engineer",
+      "department": "Engineering",
+      "phone": "+919840242142",
+      "role": "employee"
+    },
+    {
+      "id": "LEAD01",
+      "name": "Marcus Aurelius",
+      "email": "marcus.lead@company.com",
+      "password": "password123",
+      "role": "lead",
+      "designation": "Engineering Team Lead",
+      "department": "Engineering",
+      "phone": "+1 (555) 019-9999",
+      "leaveBalance": {
+        "annual": 20,
+        "sick": 10,
+        "casual": 6
+      },
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "status": "Active"
+    }
+  ],
+  "attendance": [
+    {
+      "date": "2026-06-09",
+      "employeeId": "EMP001",
+      "clockIn": "09:05:00",
+      "clockOut": null,
+      "status": "Present",
+      "breaks": [
+        {
+          "type": "short",
+          "start": "11:00:00",
+          "end": "11:15:00",
+          "duration": 15
+        }
+      ],
+      "lunch": null
+    },
+    {
+      "date": "2026-06-09",
+      "employeeId": "EMP002",
+      "clockIn": "08:50:00",
+      "clockOut": null,
+      "status": "Present",
+      "breaks": [],
+      "lunch": {
+        "start": "13:00:00",
+        "end": null,
+        "duration": null
+      }
+    },
+    {
+      "date": "2026-06-09",
+      "employeeId": "EMP003",
+      "clockIn": "09:30:00",
+      "clockOut": null,
+      "status": "Late",
+      "breaks": [],
+      "lunch": null
+    },
+    {
+      "date": "2026-06-09",
+      "employeeId": "EMP004",
+      "clockIn": "09:00:00",
+      "clockOut": "18:00:00",
+      "status": "Present",
+      "breaks": [
+        {
+          "type": "short",
+          "start": "10:30:00",
+          "end": "10:45:00",
+          "duration": 15
+        }
+      ],
+      "lunch": {
+        "start": "13:00:00",
+        "end": "14:00:00",
+        "duration": 60
+      }
+    },
+    {
+      "date": "2026-06-10",
+      "employeeId": "EMP001",
+      "clockIn": "11:12:46",
+      "clockOut": "11:13:05",
+      "status": "Late",
+      "breaks": [
+        {
+          "type": "short",
+          "start": "11:12:58",
+          "end": "11:13:02",
+          "duration": 1
+        },
+        {
+          "type": "short",
+          "start": "12:40:04",
+          "end": "12:40:06",
+          "duration": 0
+        }
+      ],
+      "lunch": {
+        "start": "11:12:50",
+        "end": "11:12:56",
+        "duration": 0
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TSK001",
+      "title": "Redesign Settings Dashboard",
+      "description": "Create a high-fidelity mockup for the main settings page with dark theme integration.",
+      "priority": "High",
+      "status": "in_progress",
+      "assignedTo": [
+        "EMP004"
+      ],
+      "startDate": "2026-06-05",
+      "deadline": "2026-06-12",
+      "estimatedHours": 15,
+      "category": "Design",
+      "dependencies": [],
+      "attachments": [],
+      "comments": [],
+      "submissions": []
+    },
+    {
+      "id": "TSK003",
+      "title": "Integrate CSV Attendance Export",
+      "description": "Add backend controller and frontend button to download the monthly attendance sheet as Excel/CSV.",
+      "priority": "Medium",
+      "status": "pending",
+      "assignedTo": [
+        "EMP001"
+      ],
+      "startDate": "2026-06-08",
+      "deadline": "2026-06-15",
+      "estimatedHours": 8,
+      "category": "Engineering",
+      "dependencies": [],
+      "attachments": [],
+      "comments": [],
+      "submissions": []
+    },
+    {
+      "id": "TSK004",
+      "title": "Write Unit Tests for Break Logger",
+      "description": "Achieve 85% coverage on break tracker utilities, including negative offset checks.",
+      "priority": "Low",
+      "status": "completed",
+      "assignedTo": [
+        "EMP001"
+      ],
+      "startDate": "2026-06-01",
+      "deadline": "2026-06-08",
+      "estimatedHours": 10,
+      "category": "Engineering",
+      "dependencies": [],
+      "attachments": [],
+      "comments": [],
+      "submissions": []
+    },
+    {
+      "id": "TSK004",
+      "title": "deploy backend",
+      "description": "tms application\n",
+      "priority": "Medium",
+      "category": "Engineering",
+      "assignedTo": [
+        "EMP001",
+        "EMP006"
+      ],
+      "startDate": "2026-06-10",
+      "deadline": "2026-06-10",
+      "estimatedHours": 0,
+      "dependencies": [],
+      "attachments": [],
+      "createdBy": "LEAD01",
+      "status": "pending"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "MTG001",
+      "title": "Daily Engineering Standup",
+      "description": "Sync on daily tasks, roadblocks, and deployment targets.",
+      "date": "2026-06-09",
+      "time": "10:00",
+      "duration": 30,
+      "link": "https://meet.google.com/abc-defg-hij",
+      "attendees": [
+        "EMP001",
+        "EMP003",
+        "EMP004"
+      ]
+    },
+    {
+      "id": "MTG002",
+      "title": "Product Alignment Review",
+      "description": "Align design systems, settings layout, and roadmap specs.",
+      "date": "2026-06-09",
+      "time": "15:00",
+      "duration": 45,
+      "link": "https://meet.google.com/xyz-uvwx-yza",
+      "attendees": [
+        "EMP002",
+        "EMP004",
+        "ADMIN01"
+      ]
+    },
+    {
+      "id": "MTG003",
+      "title": "Weekly HR General Sync",
+      "description": "Performance metrics overview and updates on company regulations.",
+      "date": "2026-06-11",
+      "time": "11:00",
+      "duration": 60,
+      "link": "https://meet.google.com/mno-pqrs-tuv",
+      "attendees": [
+        "ADMIN01",
+        "EMP001",
+        "EMP002",
+        "EMP003",
+        "EMP004"
+      ]
+    }
+  ],
+  "settings": {
+    "companyName": "NovaCorp Technologies",
+    "workingHours": {
+      "start": "09:00",
+      "end": "18:00",
+      "breakAllowance": 30,
+      "lunchAllowance": 60
+    },
+    "holidays": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-07-04",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-11-26",
+        "name": "Thanksgiving"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}
